@@ -43,7 +43,7 @@ Full legal framework and methodology: https://safeareasparis.com/legal.php
 
 ## About the author
 
-Built by **Anthony Nick** — product architect and developer with 25+ years in web, data analytics and UX/UI. Independent Analytics Lab.
+Built by **Anthony Nick** — product architect and developer with 25+ years in web, data analytics and UX/UI. 
 
 - GitHub: https://github.com/AnthonyNickPro
 
